@@ -14,6 +14,13 @@ Get the latest version from **[Releases](https://github.com/noam76tr/slicyweb-re
 
 SlicyWeb tells you when a new version is published (Help > Check For Updates).
 
+## Use it online
+
+SlicyWeb also works in a browser on a computer, without installing it: **[slicyweb.pages.dev](https://slicyweb.pages.dev/)**.
+
+- Chrome or Edge 137 or later. Firefox 129 or later and Safari 17 or later, with limits: Save downloads the project, no recent projects.
+- The same program as for Windows: your models and projects never leave your browser. See Help > Manual, SlicyWeb online and Privacy.
+
 ## Problems and questions
 
 Open an issue: **[Issues](https://github.com/noam76tr/slicyweb-releases/issues)**. Paste the information given by **Help > About > Copy Information**.
